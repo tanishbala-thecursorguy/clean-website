@@ -1,0 +1,25 @@
+"use client";
+
+import { Navigation } from "./components/Navigation";
+import { Hero } from "./components/Hero";
+import { About } from "./components/About";
+import { ProjectGrid } from "./components/ProjectGrid";
+import { Services } from "./components/Services";
+import { Contact } from "./components/Contact";
+import { Footer } from "./components/Footer";
+
+export default function App() {
+  return (
+    <div className="min-h-screen bg-white">
+      <Navigation />
+      <main>
+        <Hero />
+        <About />
+        <ProjectGrid />
+        <Services />
+        <Contact />
+      </main>
+      <Footer />
+    </div>
+  );
+}
